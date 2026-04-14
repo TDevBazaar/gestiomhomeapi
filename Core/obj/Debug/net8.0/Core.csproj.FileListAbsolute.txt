@@ -1,0 +1,12 @@
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\bin\Debug\net8.0\Core.deps.json
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\bin\Debug\net8.0\Core.dll
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\bin\Debug\net8.0\Core.pdb
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.dll
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\Core.pdb
+D:\Embudo de Ventas\Apps\GestionHome3\ApiGestionhome\Core\obj\Debug\net8.0\ref\Core.dll
